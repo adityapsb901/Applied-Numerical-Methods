@@ -4,14 +4,6 @@ This repository contains numerical analysis implementations developed for univer
 
 ---
 
-## Repository Structure
-
-* **`Lab Assignments/`**: Standalone MATLAB scripts developed for weekly laboratory assignments, implementing core numerical routines.
-* **`Lab Exam/`**: Solution set and implementation scripts used during the final laboratory examination.
-* **`Numerical Methods Package/`**: A modular, STL-style C++ library providing optimized, production-ready headers for mathematical computing.
-
----
-
 ## C++ Library Modules
 
 The custom C++ implementation is organized into stateless, decoupled namespaces:
